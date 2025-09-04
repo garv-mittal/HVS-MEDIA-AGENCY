@@ -1,0 +1,23 @@
+# Placeholder environment variables for the HVS Media Agency backend.
+# Create a .env file in the /backend directory and add these variables with your actual values.
+
+# Server Configuration
+# The port the Express server will run on. Defaults to 3001 if not set.
+PORT=3001
+
+# Nodemailer SMTP Configuration (for sending emails)
+# Your SMTP mail server host (e.g., smtp.example.com).
+SMTP_HOST=
+
+# The port for your SMTP server (e.g., 587 for TLS, 465 for SSL).
+SMTP_PORT=
+
+# The username for your SMTP server (often your full email address).
+SMTP_USER=
+
+# The password for your SMTP server (it might be an app-specific password).
+SMTP_PASS=
+
+# Email Recipient
+# The email address where you want to receive the contact form submissions.
+RECIPIENT_EMAIL=
